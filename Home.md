@@ -1,0 +1,6 @@
+Welcome to the moviesDB wiki!
+//.env.development
+API_KEY=3563eaecf02b44189c182bbe84a20c98
+API_TOKEN="eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzNTYzZWFlY2YwMmI0NDE4OWMxODJiYmU4NGEyMGM5OCIsInN1YiI6IjVkNzQ1OWE0M2E0YTEyMDAxMWQyZGMxOSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.d6e4yuzgFvOYCpO5SVn4_g-QOod2G4PQh64NJVUnUSE"
+BASE_URL=https://api.themoviedb.org/3/
+BASE_IMAGE_URL=https://image.tmdb.org/t/p/w185_and_h278_bestv2
